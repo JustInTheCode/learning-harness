@@ -1,0 +1,17 @@
+<Project>
+
+    <!-- Package versions for every project in this repo, in one place.
+         A project lists a package without a version and gets the one given here.
+
+         BenchmarkDotNet: 0.15.8, the newest stable release on 2026-12-16, fails to
+         start on .NET 11 ("GetRuntimeVersion not implemented for NotRecognized").
+         0.16.0-preview.2 and 0.14.0 both run. -->
+    <PropertyGroup>
+        <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageVersion Include="BenchmarkDotNet" Version="0.16.0-preview.2"/>
+    </ItemGroup>
+
+</Project>

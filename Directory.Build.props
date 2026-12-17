@@ -1,0 +1,11 @@
+<Project>
+
+    <!-- Shared by every project in this repo. A project that needs
+         another value sets it in its own .csproj, which overrides this file. -->
+    <PropertyGroup>
+        <TargetFramework>net11.0</TargetFramework>
+        <ImplicitUsings>false</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+</Project>

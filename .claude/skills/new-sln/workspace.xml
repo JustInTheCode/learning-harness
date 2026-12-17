@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "rider.code.cleanup.on.save": "true",
+    "rider.code.cleanup.on.save.profile": "Custom: Full Cleanup (excl. optimize usings)"
+  }
+}]]></component>
+</project>

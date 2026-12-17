@@ -1,0 +1,25 @@
+# .NET build output
+bin/
+obj/
+publish/
+
+# IDE
+.idea/
+.vs/
+.vscode/
+*.user
+*.DotSettings.user
+
+# Benchmark and test output
+BenchmarkDotNet.Artifacts/
+TestResults/
+
+# Claude Code, machine-local settings
+.claude/settings.local.json
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Output of scripts in the claude folders
+**/claude/**/out/
